@@ -1,5 +1,3 @@
-# How to Reference
+# Using the NuGet Package
 
-## Using the NuGet Package
-
-## Referencing the .dll
+# Referencing the .dll
